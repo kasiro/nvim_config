@@ -73,6 +73,28 @@ require("lazy").setup({
 	{ 'Eandrju/cellular-automaton.nvim' },
 	{ 'norcalli/nvim-colorizer.lua' },
 
+    -- lua/core/plugins.lua
+    -- {
+    --   "jake-stewart/multicursor.nvim",
+    --   branch = "1.0",
+    --   config = function()
+    --     require("multicursor-nvim").setup()
+    --     local mc = require("multicursor-nvim")
+    --     -- Добавлять курсор на следующее вхождение (как в VS Code)
+    --     vim.keymap.set({ "n", "v" }, "<M-d>", function() mc.matchAddCursor(1) end)
+    --     -- Очистка курсоров по Esc в нормальном режиме
+    --     vim.keymap.set({ "n", "v" }, "<Esc>", function() mc.clearCursors() end, { silent = true })
+    --
+    --     -- Добавить курсор на предыдущее вхождение
+    --     -- vim.keymap.set({ "n", "v" }, "<C-S-d>", function() mc.addCursor(-1) end)
+    --     -- -- Выбрать ВСЕ вхождения сразу
+    --     -- vim.keymap.set({ "n", "v" }, "<C-A-d>", function() mc.matchAddCursor(1) end)
+    --     -- -- Курсор выше/ниже
+    --     -- vim.keymap.set({ "n", "v" }, "<C-Up>", function() mc.addCursorToNearestMatch(-1) end)
+    --     -- vim.keymap.set({ "n", "v" }, "<C-Down>", function() mc.addCursorToNearestMatch(1) end)
+    --   end,
+    -- },
+
 	{
 	    'nvim-lualine/lualine.nvim',
 	    dependencies = { 'nvim-tree/nvim-web-devicons' }
