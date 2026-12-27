@@ -1,13 +1,13 @@
 -- Setup language servers.
 local capabilities = require('cmp_nvim_lsp').default_capabilities()
 
-vim.lsp.config('nil_ls', {
-    cmd = { '/run/current-system/sw/bin/nil' },
+vim.lsp.config('nixd', {
+    cmd = { 'nixd' },
     filetypes = { 'nix' },
     root_markers = { 'flake.nix', '.git' },
     capabilities = capabilities,
 })
-vim.lsp.enable('nil_ls')
+vim.lsp.enable('nixd')
 -- lspconfig.nixd.setup({
 --     capabilities = capabilities,
 -- })

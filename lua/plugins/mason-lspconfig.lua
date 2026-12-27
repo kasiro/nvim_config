@@ -3,7 +3,7 @@ require('mason-lspconfig').setup({
         'pyright',
         'rust_analyzer',
         'lua_ls',
-        'nil_ls'
+        'nixd'
     },
     handlers = {
         -- Explicit handler for pyright
@@ -16,17 +16,14 @@ require('mason-lspconfig').setup({
             })
         end,
 
-        ["nixd"] = function()
-            local lspconfig = require('lspconfig')
-            local capabilities = require('cmp_nvim_lsp').default_capabilities()
-            lspconfig.nixd.setup({
-                cmd = { 'nixd' },
-                filetypes = { 'nix' },
-                root_markers = { 'flake.nix', '.git' },
-                capabilities = capabilities,
-                -- formatting не указываем намеренно
-            })
-        end,
+        -- ["nil_ls"] = function()
+        --     local lspconfig = require('lspconfig')
+        --     local capabilities = require('cmp_nvim_lsp').default_capabilities()
+        --     lspconfig.nil_ls.setup({
+        --         capabilities = capabilities,
+        --         -- formatting не указываем намеренно
+        --     })
+        -- end,
 
         ["rust_analyzer"] = function()
             local lspconfig = require('lspconfig')
